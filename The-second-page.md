@@ -1,0 +1,1 @@
+[home page of wiki](https://github.com/Michael-Du-521/Knock-Knock-C-/wiki)
