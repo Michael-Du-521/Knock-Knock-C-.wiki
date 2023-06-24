@@ -2,7 +2,7 @@
 
 ## Introduction
 This repo was created:
-*To showcase workflows of Knock-Knock C#
-*To show pull requests
-*To show issues
-*To show wikis
+* To showcase workflows of Knock-Knock C#
+* To show pull requests
+* To show issues
+* To show wikis
