@@ -1,4 +1,4 @@
-# Wekcine to the knock knock C# wiki
+# Welcome to the knock knock C# wiki
 
 ## Introduction
 This repo was created:
